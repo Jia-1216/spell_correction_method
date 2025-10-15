@@ -1,2 +1,4 @@
 # spell_correction_method
 基于贝叶斯算法的单词纠错功能，语料库基于NLTK库
+
+spell_corect_with_NLTK基于nltk库中单词词频
